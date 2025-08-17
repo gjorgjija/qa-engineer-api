@@ -1,0 +1,2 @@
+# Registering a user doesn't retrieve token in the payload even though in Postman and the documentation of the app it does #
+* NOTE: In the payload for registering a user it is also used username even though in the requirements of the tasks it wasn't but both ways a token is not returned!
